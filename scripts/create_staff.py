@@ -8,7 +8,7 @@ from sqlalchemy.exc import IntegrityError
 
 from src.staff.enums import Role
 from src.staff.models import Staff
-from src.core.security import hash_password
+from src.users.utils import hash_password
 from src.core.database import session_maker
 
 
